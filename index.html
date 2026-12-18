@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Long Game</title>
+<meta name="claude:search" content="A free physique planner. Put in your stats and it tells you whether to cut or build first, then maps four phases with dates, calories, macros, meal portions and a 12-week training plan, with a PDF to download. Black, white and red layout with a large weight timeline chart. Also: cut or bulk calculator, body recomposition roadmap, macro planner.">
+<meta name="description" content="Cut or build first? Put your stats in and get a dated plan with calories, meals and training for every phase.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+/* black, white, red. On the black panel: red = cutting, white = building, grey = holding */
+:root{color-scheme:light;--ink:#0a0a0a;--mut:#5a5a5a;--ln:#d8d8d8;--pale:#f2f2f2;--red:#be302c;--hot:#e2413c;--sl:#fff;--gr:#8f8f8f}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3{margin:0;font-stretch:116%;font-weight:780;letter-spacing:-.022em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,6.3vw,84px);line-height:1}h2{font-size:clamp(29px,3.9vw,48px);line-height:1.05}h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0;max-width:64ch}.mut{color:var(--mut)}.in{max-width:1200px;margin:auto;padding:0 24px}section{padding:80px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border:1px solid var(--red);border-radius:8px;background:var(--red);color:#fff;font:650 16px/1.2 Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#9f2522}.btn.o{background:#fff;color:var(--ink);border-color:#8c8c8c}.btn.o:hover{background:var(--pale)}
+:focus-visible{outline:3px solid #e2413c;outline-offset:2px}[hidden]{display:none!important}a{color:inherit}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:#0a0a0a;color:#fff;padding:0;position:relative;overflow:hidden}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;height:76px}.top b{font-stretch:116%;font-weight:780;font-size:18px}.top a{font-weight:650;min-height:44px;display:flex;align-items:center}
+.hero .pic{position:absolute;right:0;top:0;width:min(66%,1150px);height:100%;object-fit:cover;object-position:50% 100%;-webkit-mask:linear-gradient(90deg,#0000 2%,#000 42%);mask:linear-gradient(90deg,#0000 2%,#000 42%)}
+.hero .t{position:relative;display:grid;gap:26px;justify-items:start;align-content:center;min-height:clamp(470px,44vw,660px);padding-block:20px 70px}
+.hero h1{max-width:8.6em}.hero .t p{font-size:19px;max-width:27em;color:#ececec}.hero .btn{min-height:58px;padding-inline:32px;font-size:18px}
+.four{background:#0a0a0a;color:#fff;padding:0 0 64px}.four svg{display:block;width:100%;height:96px;overflow:visible}
+.four ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.four p{color:#c9c9c9;margin-top:6px;font-size:15px}.four h3{font-size:21px}
+@media(min-width:761px) and (max-width:1050px){.hero h1{max-width:6.6em}.hero .t p{max-width:18em}}
+@media(max-width:760px){.hero .pic{width:100%;height:auto;aspect-ratio:1500/1015;top:60px;-webkit-mask:linear-gradient(#0000,#000 9%,#000 90%,#0000);mask:linear-gradient(#0000,#000 9%,#000 90%,#0000)}.hero .t{min-height:0;padding-block:calc(67.7vw - 4px) 44px;gap:20px}.four svg{height:56px}.four ol{grid-template-columns:1fr 1fr;gap:24px 20px}.four{padding-bottom:48px}}
+</style>
+<header class="hero"><img class="pic" src="leon-hero.jpg" width="1500" height="1015" alt="Leon Charles stood in the gym"><div class="in top"><b>Leon Charles Coaching</b><a href="#cta">1-2-1 coaching</a></div>
+<div class="in t"><h1>Cut first or build first? Get a straight answer.</h1><p>Put your stats in and I'll map out every phase for you: what to do first, how long it takes, what to eat and how to train. With actual dates, not "start Monday".</p><a class="btn" href="#planner">Build my plan</a></div></header>
+<section class="four"><div class="in"><svg viewBox="0 0 1000 96" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="7" stroke-linejoin="round"><g vector-effect="non-scaling-stroke"><path d="M0 8L250 84" stroke="#e2413c" vector-effect="non-scaling-stroke"/><path d="M250 84H500" stroke="#8f8f8f" vector-effect="non-scaling-stroke"/><path d="M500 84L750 34" stroke="#fff" vector-effect="non-scaling-stroke"/><path d="M750 34L1000 74" stroke="#e2413c" vector-effect="non-scaling-stroke"/></g></svg>
+<ol><li><h3>Cut</h3><p>Get the gut off and keep the muscle under it.</p></li><li><h3>Bring food back</h3><p>The two weeks everyone skips, then wonders why it all goes back on.</p></li><li><h3>Build</h3><p>Add size slowly, without getting fat again.</p></li><li><h3>Second cut</h3><p>A shorter one, with more to show for it.</p></li></ol></div></section>
+
+<style>
+#planner{padding:64px 0 80px}#planner>.in{display:grid;grid-template-columns:340px minmax(0,1fr);gap:48px;align-items:start}
+#f{display:grid;gap:20px}fieldset{border:0;margin:0;padding:0}legend,.l{display:block;font-weight:600;font-size:15px;padding:0;margin-bottom:6px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--pale);border-radius:8px;padding:3px}.seg label{position:relative}
+.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.seg span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:42px;border-radius:6px;font-weight:550;font-size:15px;line-height:1.15;padding:3px 4px}
+.seg input:checked+span{background:#fff;box-shadow:0 1px 3px #0003;font-weight:700}.seg input:focus-visible+span{outline:3px solid #e2413c}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}.p{display:flex;gap:6px}.u{position:relative;flex:1}
+.u input,select,.tx{width:100%;height:48px;border:1px solid #8c8c8c;border-radius:8px;background:#fff;color:var(--ink);font:600 16px Archivo,Arial,sans-serif;padding:0 11px;appearance:none;-moz-appearance:textfield}.u input{padding-right:32px}
+.u input::-webkit-inner-spin-button{display:none}.u span{position:absolute;right:10px;top:13px;font-size:14px;color:var(--mut)}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%230a0a0a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:34px;text-overflow:ellipsis}
+#f details{border-top:1px solid var(--ln);padding-top:6px}#f summary{cursor:pointer;font-weight:650;min-height:44px;display:flex;align-items:center;justify-content:space-between}#f summary::after{content:"+";font-size:22px;font-weight:500}#f details[open] summary::after{content:"\2212"}
+#f details>div{display:grid;gap:16px;padding:8px 0}.rr{display:flex;justify-content:space-between;font-size:15px;font-weight:550;gap:10px}.rr output{font-weight:700;flex:none}
+input[type=range]{width:100%;height:30px;margin:0;accent-color:var(--ink)}.s{font-size:14px;color:var(--mut)}
+#out{display:grid;gap:26px;position:sticky;top:20px;background:#0a0a0a;color:#fff;border-radius:16px;padding:clamp(24px,3.4vw,44px)}#say{font-size:17px;color:#dcdcdc}#ver{font-size:clamp(32px,4.3vw,56px)}#out .s{color:#b5b5b5}#out input[type=range]{accent-color:var(--hot)}
+#ch{overflow:visible;width:100%;height:330px;display:block}#ch text{fill:#fff;font:600 14px Archivo,Arial,sans-serif}#ch .m{fill:#b5b5b5;font-weight:500}
+#ph{display:flex;gap:4px;list-style:none;padding:0;margin:-14px 0 0}#ph li{border-top:5px solid;padding-top:8px;font-size:14px;line-height:1.35;min-width:86px}#ph b{display:block;font-size:15px}
+#wk{background:#1f1f1f;border-radius:10px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px 32px;align-items:center}#wk .x{display:grid;gap:6px}
+@media(max-width:980px){#planner>.in{grid-template-columns:minmax(0,1fr);gap:44px}#out{position:static;margin:0 -24px;border-radius:0;padding:44px 24px}#planner{padding-bottom:0}}
+@media(max-width:620px){#wk{grid-template-columns:minmax(0,1fr)}#ph{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:0}}
+</style>
+<section id="planner"><div class="in"><form id="f"><h2>Your stats</h2>
+<fieldset><legend>Plan for</legend><div class="seg" data-s="sex"></div></fieldset>
+<fieldset><legend>Units</legend><div class="seg" data-s="un"></div></fieldset>
+<div id="dims" class="g"></div>
+<div><label class="l" for="act">Your normal week</label><select id="act"><option value="1.35">Desk or driving job, 2 to 3 sessions</option><option value="1.45">Desk job, 4+ sessions and plenty of steps</option><option value="1.55">On your feet all day, plus training</option><option value="1.65">Proper manual graft, plus training</option></select></div>
+<details id="tape"><summary>Don't know your body fat?</summary><div><p class="s">Grab a tape measure. It beats guessing off a photo. Relaxed, no sucking in.</p><div class="g" id="tp"></div><p class="s" id="tr" role="status"></p><button type="button" class="btn o" id="tu">Use this number</button></div></details>
+<details id="tg"><summary>Change the targets</summary><div id="sl"></div></details></form>
+<div id="out"><div aria-live="polite" style="display:grid;gap:12px"><h2 id="ver"></h2><p id="say"></p></div>
+<div id="res" style="display:grid;gap:26px"><svg id="ch" role="img" aria-label="Your projected bodyweight through each phase"></svg><ol id="ph"></ol>
+<div id="wk"><div class="x"><label class="rr" for="pints"><span>Pints on a normal weekend</span><output id="po"></output></label><input type="range" id="pints" min="0" max="24"><label class="rr" for="tk"><span>Takeaways on a normal weekend</span><output id="to"></output></label><input type="range" id="tk" min="0" max="5"></div><div><h3 id="wh"></h3><p id="wp" style="margin-top:6px"></p></div></div>
+<a class="btn" id="go" href="#gate" style="min-height:58px;font-size:18px">Get the full plan</a><p class="s">Estimates based on your inputs, not a promise. Real weight loss never runs in a straight line.</p></div></div></div></section>
+
+<style>
+#gate{background:var(--red);color:#fff}#gate .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px 80px;align-items:center}#gate p{font-size:18px}#gate .c,#gate .s{font-size:14px}#gate .btn{background:#0a0a0a;border-color:#0a0a0a;min-height:56px}#gate .btn:hover{background:#333}
+#gf{background:#fff;color:var(--ink);padding:28px;border-radius:14px;display:grid;gap:16px}.c{display:flex;gap:11px;font-size:14px;line-height:1.45}.c input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--red)}
+.hp{position:absolute;left:-5000px}
+</style>
+<section id="gate"><div class="in"><div style="display:grid;gap:16px"><h2>Get the full plan behind the dates</h2><p>Calories and macros for every phase. Five meals with the portions worked out for you. A 12-week training plan with deloads built in. All of it in a PDF you can keep on your phone.</p></div>
+<form id="gf" method="post" target="mc"><div><label class="l" for="fn">First name</label><input class="tx" id="fn" name="FNAME" autocomplete="given-name" required></div><div><label class="l" for="em">Email</label><input class="tx" id="em" name="EMAIL" type="email" autocomplete="email" required></div>
+<label class="c"><input type="checkbox" id="ok"><span>Email me training and nutrition advice, and tell me when coaching spaces open. Unsubscribe any time. Leave it blank and you still get the plan.</span></label>
+<div class="hp" aria-hidden="true"><input id="hp" name="b_9d11a72a3736b1f1dd92fdfc9_b895da0481" tabindex="-1" autocomplete="off"></div><button class="btn">Unlock my plan</button><p class="s" id="pv" hidden style="color:var(--mut)">Preview: unlocks the plan without sending the details anywhere.</p></form><iframe name="mc" title="Sign-up" hidden></iframe></div></section>
+
+<style>
+#plan{border-top:1px solid var(--ln)}#plan>.in{display:grid;gap:72px}.bl{display:grid;gap:24px}.hd{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end}.act{display:flex;gap:10px;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{min-height:44px;padding:8px 16px;border:1px solid #8c8c8c;background:#fff;color:var(--ink);border-radius:8px;font:600 15px/1.2 Archivo,Arial,sans-serif;cursor:pointer}.tabs [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px 64px}#pd dl{margin:0}#pd dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--ln);padding:9px 0}#pd dd{margin:0;font-weight:700;text-align:right}
+.mc{background:var(--pale);border-radius:12px;padding:22px 24px;margin-bottom:14px}.mc:first-child{background:#0a0a0a;color:#fff}.mc:first-child .mut{color:#c4c4c4}.mc:first-child .n div:first-child b{color:#ff5a54}.mc .n{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:12px;margin:8px 0}.mc .n b{display:block;font-size:clamp(21px,3.2vw,38px);line-height:1.1;font-weight:780;font-stretch:112%;letter-spacing:-.02em}.mc .n{font-size:14px}
+#pd ul{margin:0;padding-left:19px}#pd li{margin:6px 0}
+.meals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:28px 26px}.meals ul,.ses ul{list-style:none;margin:10px 0 0;padding:0}.meals li{display:flex;gap:10px;padding:5px 0}.meals li b{flex:none;width:3.4em;text-align:right}.meals .s{margin-top:8px}
+.wks{display:flex;gap:6px;flex-wrap:wrap}.wks button{width:44px;padding:0}.wks button.dl:not([aria-pressed=true]){background:var(--pale)}
+.ses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:36px 56px}.ses li{display:grid;grid-template-columns:minmax(0,1fr) auto 3.2em;gap:14px;border-bottom:1px solid var(--ln);padding:6px 0;align-items:center}.ses li b{font-weight:600}.ses a{font-size:14px;color:var(--mut);min-height:36px;display:flex;align-items:center;justify-content:end}
+@media(max-width:760px){#pd{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="plan" hidden tabindex="-1"><div class="in">
+<div class="bl"><div class="hd"><h2 id="hi"></h2><div class="act"><button class="btn" type="button" id="pdf">Download PDF</button><button class="btn o" type="button" id="cp">Copy plan</button></div></div><p class="s" id="st" role="status"></p><div class="tabs" id="pt"></div><p id="pi" style="font-size:18px"></p><div id="pd"></div></div>
+<div class="bl"><h2>What that looks like on a plate</h2><p>Same five meals all the way through, so you're not relearning how to eat every few months. Only the portions move. Get the first one in before the coffee. Weigh everything raw or dry.</p><div class="tabs" id="mt"></div><div class="meals" id="ml"></div><p class="mut" id="mx"></p></div>
+<div class="bl"><h2>Your 12-week training plan</h2><p id="ti"></p><div class="tabs" id="tt"></div><div class="g" style="max-width:420px;grid-template-columns:1fr"><div class="seg" data-s="wh"></div></div><div><span class="l">Week</span><div class="tabs wks" id="tw"></div></div><p id="tn"></p><div class="ses" id="ts"></div></div>
+</div></section>
+
+<style>.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}.res img{width:100%;height:auto;display:block;border-radius:8px}@media(max-width:700px){.res{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;scroll-padding:24px}.res img{flex:none;width:76%;scroll-snap-align:start}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px 64px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.faq details{border-bottom:1px solid var(--ln)}.faq summary{cursor:pointer;font-weight:650;font-size:17px;padding:16px 0}.faq details p{padding-bottom:18px;color:var(--mut)}
+#cta{background:#0a0a0a;color:#fff}#cta p{font-size:18px;color:#dcdcdc}#cta .btn{min-height:58px;font-size:18px}#cta .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px 72px;align-items:start}#cta .in>div{display:grid;gap:18px}
+#cta ul{list-style:none;margin:0;padding:0}#cta li{border-top:1px solid #444;padding:13px 0;color:#dcdcdc}#cta li b{display:block;color:#fff;font-size:17px}
+#dm{background:var(--red);border-radius:14px;padding:24px;display:grid;gap:14px}#dm blockquote{margin:0;font-size:19px;font-weight:650;line-height:1.4}#dm .btn{background:#fff;color:#0a0a0a;border-color:#fff}#dm .btn:hover{background:#eee}#dm p{font-size:15px;color:#fff}
+@media(max-width:860px){#cta .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0a0a0a;padding:40px 0 60px}footer p{font-size:14px;color:#c4c4c4;max-width:90ch;margin-bottom:10px}</style>
+<section><div class="in"><h2>Same blokes, different standards</h2><p class="mut" style="margin-top:10px">Real clients of mine who stopped winging it.</p><div class="res" id="rs" tabindex="0" role="region" aria-label="Client results"></div></div></section>
+<section id="cta"><div class="in"><div><h2 id="ch2">The plan's the easy bit</h2>
+<p>You've had plans before. They're sat in your camera roll. Every one of them worked until work went mental, the kids stopped sleeping and nobody noticed you'd stopped.</p>
+<p>That's what 1-2-1 coaching is for. I notice. Then we change the plan so it fits the week you've actually had, instead of you binning it and waiting for Monday.</p>
+<p>Think you're too busy? So is every dad I coach. It's built round your job, your kids and your weekends. It's monthly, with 28 days' notice if you want to stop.</p>
+<div id="dm"><p>Send me this on Instagram:</p><blockquote id="dt"></blockquote><a class="btn" id="cl" href="https://ig.me/m/leoncharlesofficial" target="_blank" rel="noopener">Copy it and open Instagram</a><p id="ds" role="status">It comes straight to me, not a bot. I'll ask about your training, your food and what keeps going wrong, then tell you straight if I can help. Your call, brother.</p></div></div>
+<ul><li><b>Training built round your week</b>Your days, your kit, your job. Not a template with your name on it.</li><li><b>Food that gets adjusted every week</b>Your own meal plan, changed off your actual results.</li><li><b>Weekly video check-ins</b>I go through your photos, weight and training myself.</li><li><b>Form reviews</b>Film your lifts, send them over, and I'll tell you what to fix.</li><li><b>My WhatsApp</b>For when the week goes tits up and you need a plan B.</li><li><b>Coaching through every phase</b>The cut, bringing the food back, the build and whatever comes after. Most people only ever get help with the first one.</li></ul></div></section>
+<section><div class="in" style="display:grid;gap:72px"><div class="two"><h2>Who's behind this</h2><p style="font-size:18px">I'm Leon. Dad of two girls, ex-competitive bodybuilder, seven years coaching dads. I used to be the bloke in the baggy top sweating by the pool because I wouldn't take it off. I've done the cutting, the building and the getting it wrong, so this is the order I'd put you through it.</p></div>
+<div class="two faq"><h2>Questions</h2><div><details><summary>Is it free?</summary><p>Yes. You see your answer and your dates straight away. The full plan costs you an email address.</p></details>
+<details><summary>How does it decide whether I cut or build?</summary><p>On body fat. Men at 16% or over and women at 26% or over cut first, because building on top of that mostly makes you bigger round the middle. Under that, you've earned the right to build.</p></details>
+<details><summary>Where do the numbers come from?</summary><p>Maintenance uses the Katch-McArdle formula, which works off lean mass, multiplied by how active you are. It assumes you hold on to your muscle while you diet, which is why protein and training aren't optional. A pint is counted as 200 calories and a takeaway as 700 on top of a normal dinner.</p></details>
+<details><summary>What if I want it built around me?</summary><p>That's 1-2-1 coaching. Your training and food get built round your week and changed as you go. Message me COACH on Instagram and I'll tell you straight if I can help.</p></details></div></div></div></section>
+<footer><div class="in"><p>Over 18s only. This is general information, not medical advice. Speak to your GP first if you're pregnant, have a health condition, take medication or have had a difficult relationship with food.</p><p>Look Good Fitness Ltd. <a href="https://instagram.com/leoncharlesofficial">@leoncharlesofficial</a> on Instagram.</p></div></footer>
+
+<script src="jspdf.js"></script>
+<script>{
+// ---------- SETTINGS ----------
+const MC='https://lookgoodfitness.us5.list-manage.com/subscribe/post?u=9d11a72a3736b1f1dd92fdfc9&id=b895da0481&f_id=00f58de3f0';
+const TAG_ID='3512816';        // the NUMBER of the Mailchimp tag, not its name
+const VIDEOS={};        // your own demos: {'Leg press':'https://youtu.be/...'}; anything missing opens a YouTube search
+const PREVIEW=!!self.claude||/claude/.test(location.hostname)||location.protocol==='file:';
+// ------------------------------
+const $=i=>document.getElementById(i),KEY='lg1',esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let S={sex:'m',un:'st',age:38,kg:105,cm:178,bf:28,act:'1.55',pace:.75,t1:15,t2:12,gain:.5,bw:24,pro:2.2,fat:45,pints:6,tk:1,wh:'gym',open:0,name:'',p:0,m:0,plan:'',wk:1,n:16,w:40,h:42};
+const OPT={sex:[['m','Men'],['f','Women']],un:[['st','Stone, feet'],['kg','Kilos, cm']],wh:[['gym','Gym'],['home','Home with dumbbells']]};
+const n0=x=>Math.round(x).toLocaleString('en-GB'),r5=x=>Math.round(x/5)*5,r10=x=>Math.round(x/10)*10,f1=x=>(Math.round(x*10)/10)+'';
+const wt=k=>{if(S.un==='kg')return f1(k)+'kg';const l=Math.round(k*2.20462);return Math.floor(l/14)+'st'+(l%14?' '+l%14+'lb':'')};
+const df=k=>S.un==='kg'?f1(k)+'kg':f1(k*2.20462)+'lb';
+const dplus=d=>{const t=new Date();t.setHours(12,0,0,0);t.setDate(t.getDate()+1+Math.round(d));return t},fd=(d,o)=>new Intl.DateTimeFormat('en-GB',o).format(d),LG={day:'numeric',month:'long',year:'numeric'},SH={month:'short',year:'numeric'};
+const W=()=>S.sex==='f',lim=()=>W()?{t1:[20,30],t2:[18,26],cut:26,ceil:30,fl:1400}:{t1:[10,20],t2:[9,17],cut:16,ceil:19,fl:1600};
+
+// engine
+const tdee=lean=>(370+21.6*lean)*+S.act;
+const diet=(w,lean)=>{const t=tdee(lean),f=Math.min(lim().fl,t);return Math.max(f,t-Math.min(S.pace/100*w*1100,t*.25))};
+const mac=(cal,w)=>{const p=r5(Math.min(250,S.pro*w)),c=r10(cal);return{cal:c,p,f:S.fat,c:Math.max(0,Math.round((c-p*4-S.fat*9)/4))}};
+function cut(w,lean,tgt,x=0){const goal=lean/(1-tgt/100),pts=[[0,w]],w0=w;let k=0,c=0;while(k<160){const b=c>11,l=((b?0:tdee(lean)-diet(w,lean))*7-x)/7700,nw=w-l;c=(c+1)%14;if(nw<=goal){k+=(w-goal)/l;pts.push([k,goal]);return{pts,wk:Math.ceil(k),end:goal,goal,w0,ok:1,raw:k}}w=nw;k++;pts.push([k,w])}return{pts,wk:k,end:w,goal,w0,ok:0,raw:k}}
+function build(){const L=lim();let w=S.kg,lean=w*(1-S.bf/100),at=0;const P=[],add=(o)=>{o.at=at;o.from=dplus(at*7);o.lean0=lean;P.push(o);at+=o.wk};
+const first=S.bf>=L.cut;
+if(first){const c=cut(w,lean,S.t1);add({k:'cut',t:'Cut',col:'var(--hot)',...c,bf0:S.bf,bf1:S.t1});w=c.end;
+add({k:'rev',t:'Bring food back',col:'var(--gr)',wk:2,w0:w,end:w,pts:[[0,w],[2,w]],bf0:S.t1,bf1:S.t1,low:diet(w,lean)})}
+const holds=Math.floor((S.bw-1)/16),tot=S.bw+holds*4,pts=[[0,w]];const w0=w,b0=first?S.t1:S.bf,l0=lean;let g=0,k=0;while(g<S.bw){if(g&&g%16===0&&!pts.h?.[g]){(pts.h??={})[g]=1;k+=4;pts.push([k,w])}w*=1+S.gain/100/4.345;g++;k++;pts.push([k,w])}
+const sur=w0*S.gain/100/30.4*7700,b1=(1-(l0+(w-w0)/2)/w)*100;add({k:'build',t:'Build',col:'var(--sl)',wk:tot,w0,end:w,pts,bf0:b0,bf1:b1,sur,holds});lean=l0+(w-w0)/2;
+if(b1>S.t2+.3){const c=cut(w,lean,S.t2);add({k:'cut2',t:first?'Second cut':'Cut',col:'var(--hot)',...c,bf0:b1,bf1:S.t2})}
+return{P,first,tot:at,ok:P.every(p=>p.ok!==0)}}
+function days(p){const l=p.lean0;if(p.k==='cut'||p.k==='cut2'){const d=diet(p.w0,l),t=tdee(l);return[['Diet day',mac(d,p.w0),'Most days. This is where the work gets done.'],['Refeed day',mac(Math.max(d,t*.95),p.w0),"When training goes flat, and no more than once a week. All the extra is carbs. Put it on your hardest session."]]}
+if(p.k==='rev'){const t=tdee(l);return[['Week one',mac((p.low+t)/2,p.w0),'Halfway back to maintenance.'],['Week two',mac(t,p.w0),'All the way back up. This is what holding your weight feels like.']]}
+const t=tdee(l);return[['Start',mac(t+p.sur,p.w0),'A small surplus. You\'re feeding training, not having a second Christmas.'],...(p.holds?[['Hold weeks',mac(tdee(l+(p.end-p.w0)/4),p.w0),'Four weeks at maintenance after every 16 of building.']]:[]),['End',mac(tdee(l+(p.end-p.w0)/2)+p.sur,p.end),'Where it creeps up to as you get bigger.']]}
+const LIM=[[()=>S.age>=18&&S.age<=80,'This is for over 18s. Pop your real age in.'],[()=>S.cm>=140&&S.cm<=215,"That height doesn't look right. Have another go."],[()=>S.kg>=45&&S.kg<=250,"That weight doesn't look right. Have another go."],[()=>S.bf>=(W()?14:7)&&S.bf<=55,"That body fat doesn't look right. Use the tape measure if you're not sure."],[()=>S.kg/(S.cm/100)**2>=19.5,"You're already light for your height, so this isn't the right tool for you. Have a chat with your GP or a coach before dieting."]];
+let R;
+
+// inputs
+const st=k=>{const l=Math.round(k*2.20462);return[Math.floor(l/14),l%14]},ft=c=>{const i=Math.round(c/2.54);return[Math.floor(i/12),i%12]};
+const U=(id,v,u,l)=>`<div class="u"><input type="number" inputmode="decimal" step="any" id="${id}" value="${v}" aria-label="${l}"><span>${u}</span></div>`;
+const Bx=(l,x)=>`<div><span class="l">${l}</span><div class="p">${x}</div></div>`;
+function dims(){const k=S.un==='kg',a=st(S.kg),h=ft(S.cm);$('dims').innerHTML=Bx('Weight',k?U('w1',f1(S.kg),'kg','Weight in kilos'):U('w1',a[0],'st','Weight, stone')+U('w2',a[1],'lb','Weight, pounds'))+Bx('Height',k?U('h1',Math.round(S.cm),'cm','Height in cm'):U('h1',h[0],'ft','Height, feet')+U('h2',h[1],'in','Height, inches'))+Bx('Age',U('age',S.age,'yrs','Age'))+Bx('Body fat',U('bf',f1(S.bf),'%','Body fat percentage'))}
+function tape(){$('tp').innerHTML=Bx('Neck',U('n',S.n,'in','Neck in inches'))+Bx(W()?'Waist, narrowest':'Waist at belly button',U('w',S.w,'in','Waist in inches'))+(W()?Bx('Hips, widest',U('h',S.h,'in','Hips in inches')):'')}
+const navy=()=>{const l=Math.log10,h=S.cm/2.54,x=W()?163.205*l(S.w+S.h-S.n)-97.684*l(h)-78.387:86.01*l(S.w-S.n)-70.041*l(h)+36.76;return isFinite(x)&&x>4&&x<60?Math.round(x*2)/2:null};
+const SL=[['pace','How fast you cut (bodyweight a week)',.4,1,.05,v=>v.toFixed(2)+'%'],['t1','Body fat to cut to first',0,0,.5,v=>v+'%'],['bw','Weeks of building',16,48,4,v=>v+' weeks'],['gain','How fast you build (bodyweight a month)',.25,1,.05,v=>v.toFixed(2)+'%'],['t2','Body fat to finish at',0,0,.5,v=>v+'%'],['pro','Protein per kg of bodyweight',1.8,2.6,.1,v=>v.toFixed(1)+'g'],['fat','Fat a day',40,80,5,v=>v+'g']];
+function sliders(){const L=lim();$('sl').innerHTML=SL.map(([k,l,a,b,s,f])=>{if(L[k])[a,b]=L[k];S[k]=Math.min(b,Math.max(a,S[k]));return`<div><label class="rr" for="${k}"><span>${l}</span><output id="${k}-v">${f(S[k])}</output></label><input type="range" id="${k}" min="${a}" max="${b}" step="${s}" value="${S[k]}"></div>`}).join('')+'<p class="s">Carbs fill whatever calories are left.</p>'}
+function segs(){for(const e of document.querySelectorAll('[data-s]')){const k=e.dataset.s;e.innerHTML=OPT[k].map(([v,t])=>`<label><input type="radio" name="${k}" id="${k}-${v}" value="${v}" ${S[k]===v?'checked':''}><span>${t}</span></label>`).join('')}}
+function inputs(){segs();dims();tape();sliders();$('act').value=S.act;$('pints').value=S.pints;$('tk').value=S.tk}
+$('f').addEventListener('submit',e=>e.preventDefault());
+document.addEventListener('input',e=>{const t=e.target,i=t.id,v=x=>+($(x)?.value||0),k=S.un==='kg';if(t.closest('#gf'))return;
+if(t.name==='un'){S.un=t.value;dims()}else if(t.name==='sex'){S.sex=t.value;Object.assign(S,W()?{t1:24,t2:22,fat:55,bf:34,kg:76,cm:165}:{t1:15,t2:12,fat:45,bf:28,kg:105,cm:178});S.plan='';inputs()}else if(t.name==='wh'){S.wh=t.value}
+else if(i==='act')S.act=t.value;else if(i==='w1'||i==='w2')S.kg=k?v('w1'):(v('w1')*14+v('w2'))/2.20462;else if(i==='h1'||i==='h2')S.cm=k?v('h1'):(v('h1')*12+v('h2'))*2.54;
+else if(i in S){S[i]=+t.value;const s=SL.find(x=>x[0]===i);if(s)$(i+'-v').textContent=s[5](S[i]);if(i==='t1'&&S.t2>S.t1){S.t2=S.t1;sliders()}if(i==='t2'&&S.t2>S.t1){S.t1=S.t2;sliders()}}
+render()});
+$('tu').onclick=()=>{const b=navy();if(b){S.bf=b;dims();render();$('tape').open=false;$('bf').focus()}};
+
+// result
+function render(){const L=lim(),b=navy();$('tr').textContent=b?`That works out at about ${b}%. Give or take 3 or 4.`:'Check those measurements.';$('tu').disabled=!b;
+$('po').textContent=S.pints;$('to').textContent=S.tk;
+const e=LIM.find(x=>!x[0]());$('res').style.display=e?'none':'grid';$('gate').hidden=!!S.open||!!e;$('plan').hidden=!S.open||!!e;$('go').href=S.open?'#plan':'#gate';$('go').textContent=S.open?'See my full plan':'Get the full plan';if(e){R=null;offer();$('ver').textContent='Check your stats';$('say').textContent=e[1];return}
+R=build();const a=R.P[0],z=R.P.at(-1);
+$('ver').textContent=R.first?`Cut first. You'll be ${wt(a.end)} by ${fd(dplus(a.raw*7),LG)}.`:`Build first. You're lean enough to get on with it.`;
+$('say').textContent=(R.first?`That's ${a.wk} weeks to take you from ${f1(S.bf)}% to ${f1(S.t1)}% body fat. After that you bring the food back, build for ${R.P[2].wk} weeks and tidy up.`:`At ${f1(S.bf)}% another diet just makes you smaller. Build for ${a.wk} weeks, then ${z.k==='cut2'?'cut to show it off.':'see where you are.'}`)+` The whole thing takes ${R.tot} weeks and you finish around ${wt(z.end)} at ${f1(z.bf1)}%.`+(R.ok?'':' One of these cuts runs past three years, so pick a closer target first.');
+const bl=R.P.find(p=>p.k==='build');if(bl.bf1>L.ceil)$('say').textContent+=` Watch the build though: it takes you over ${L.ceil}% body fat. Shorten it or slow it down.`;
+$('ph').innerHTML=R.P.map(p=>`<li style="flex:${Math.max(p.wk,R.tot*.15)};border-color:${p.col}"><b>${p.t}</b>${p.wk} weeks<br>${fd(p.from,SH)}</li>`).join('');
+// weekends
+const cu=R.P.find(p=>p.k[0]==='c'),x=S.pints*200+S.tk*700;$('wk').hidden=!cu;if(cu){const B=cut(cu.w0,cu.lean0,cu.bf1,x),late=Math.round(B.raw-cu.raw);$('wh').textContent=!x?'Nothing eating into your week':!B.ok?'Those weekends cancel the diet out':late<1?'Your weekends barely touch it':`Weekends add ${late} week${late>1?'s':''} to your cut`;$('wp').textContent=!x?'Keep it that way and your dates stand.':`Around ${n0(x)} extra calories every weekend. `+(!B.ok?"You can be spot on all week and still get fuck all for it.":"Plan for them and you don't have to give them up.")}
+draw();offer();if(S.open)plan();save()}
+function draw(){if(!R)return;const s=$('ch'),w=s.clientWidth,H=s.clientHeight||330,all=R.P.flatMap(p=>p.pts.map(q=>q[1])),hi=Math.max(...all),lo=Math.min(...all),T=R.tot,X=k=>6+k/T*(w-12),Y=v=>46+(hi-v)/(hi-lo||1)*(H-134),base=H-30;let o='';const sm=w<560;
+for(const p of R.P){const q=p.pts.map(([k,v],i)=>(i?'L':'M')+X(p.at+k*p.wk/(p.raw||p.wk)).toFixed(1)+' '+Y(v).toFixed(1)).join(''),x0=X(p.at),x1=X(p.at+p.wk);o+=`<path d="${q}L${x1} ${base}L${x0} ${base}Z" style="fill:${p.col}" opacity=".2"/><path d="${q}" fill="none" style="stroke:${p.col}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>`}
+const pt=[[0,S.kg,S.bf,'s'],...R.P.filter(p=>p.k!=='rev').map(p=>[p.at+p.wk,p.end,p.bf1,p.k])];
+pt.forEach(([k,v,b,t],i)=>{const last=i===pt.length-1,px=X(k),an=i===0?'start':last?'end':'middle',up=(t==='build'&&!last)||t==='s',dy=up?-30:24;o+=`<circle cx="${px}" cy="${Y(v)}" r="6" fill="#0a0a0a" stroke="#fff" stroke-width="3"/><text x="${i===0?2:last?w-2:px}" y="${Y(v)+dy}" text-anchor="${an}">${wt(v)}</text><text class="m" x="${i===0?2:last?w-2:px}" y="${Y(v)+dy+17}" text-anchor="${an}">${f1(b)}%</text>`});
+o+=`<path d="M0 ${base}H${w}" stroke="#8c8c8c"/><text class="m" x="2" y="${H-8}">${fd(dplus(0),SH)}</text><text class="m" x="${w-2}" y="${H-8}" text-anchor="end">${fd(dplus(T*7),SH)}</text>`;s.setAttribute('viewBox',`0 0 ${w} ${H}`);s.innerHTML=o}
+const ro=new ResizeObserver(draw);ro.observe($('ch'));
+
+// phases
+const TXT={cut:["Get the fat off and keep the muscle that's under it. Nothing clever. Hit your protein, lift heavy, walk more than you think you need to.",["Weigh in most mornings and go off the weekly average. One shit weigh-in means nothing.","Stuck for two or three weeks? Add a 20 to 30 minute walk most days before you touch your food.","Still stuck after that? Take 100 to 150 calories off, from carbs.","After every 12 weeks of dieting, take two weeks at maintenance. They're already in your dates."]],
+rev:["The bit everyone skips, then they wonder why it all goes back on. Two weeks of bringing the food up properly.",["The scales will jump a kilo or two. That's water and food, not fat.","Put most of the extra carbs around training.","Keep your steps where they were. Don't drop everything because the diet's done."]],
+build:["Slow and boring on purpose. If the belt's getting tight quicker than the lifts are going up, you're just getting fat again.",["Beat something in the logbook every week, even if it's one rep.","Gaining too quick? Take 100 calories off. Nothing moving for three weeks? Add 100 to 150 from carbs.","After 16 weeks of building, hold at maintenance for four before you push again.","Measure your waist every fortnight. It tells you the truth before the mirror does."]]};TXT.cut2=["Same rules as any cut, but there's more muscle underneath this time. It's shorter, and the last few weeks are the hardest.",TXT.cut[1]];
+function facts(p){const a=[['Starts',fd(p.from,LG)],['Length',p.wk+' weeks'],['Weight',wt(p.w0)+(p.k==='rev'?'':' to '+wt(p.end))],['Body fat',f1(p.bf0)+'%'+(p.k==='rev'?'':' to '+f1(p.bf1)+'%')]];if(p.k[0]==='c'){a.push(['Fat to lose',df(p.w0-p.end)],['Maintenance now',n0(r10(tdee(p.lean0)))+' kcal'])}if(p.k==='build')a.push(['Gain a month',df(p.w0*S.gain/100)],['Surplus',n0(p.sur)+' kcal a day']);const d=days(p)[0][1];a.push(['Fibre',Math.max(25,r5(d.cal*.012))+'g a day'],['Water',f1(Math.min(4,p.w0*.035))+' litres a day']);return a}
+const tab=(a,s,k)=>a.map((t,i)=>`<button type="button" data-k="${k}" data-i="${i}" aria-pressed="${i===s}">${t}</button>`).join('');
+
+// meals: [food, protein, carb, fat per 100g, base grams, scales with]
+const ML=[['Breakfast','Oats and whey',[['Oats',11,60,8,55,'c'],['Whey',80,6,6,35,'p'],['Blueberries',.7,12,.3,80]]],['Mid-morning','Skyr bowl',[['Skyr',11,4,.2,200,'p'],['Banana',1,21,.3,100],['Almonds',21,7,50,10]]],['Lunch','Chicken and rice',[['Chicken breast',23,0,1.5,165,'p'],['Basmati rice, dry',8,78,.8,60,'c'],['Peppers and onion',1,6,.2,120],['Olive oil',0,0,100,5,'f']]],['Dinner','Mince and potatoes',[['5% beef mince',21,0,5,150,'p'],['Potatoes',2,17,.1,200,'c'],['Green veg',3,4,.5,150],['Olive oil',0,0,100,4,'f']]],['Evening','Cottage cheese on toast',[['Low-fat cottage cheese',11,5,1.5,150,'p'],['Wholemeal bread',10,41,2.5,55,'c'],['Tomatoes',.7,3,.3,80]]]];
+function solve(m){const s={p:1,c:1,f:1},ix={p:1,c:2,f:3},g=(r)=>r[4]*(r[5]?s[r[5]]:1),rows=ML.flatMap(x=>x[2]);const sum=(i,k)=>rows.reduce((a,r)=>a+((k===undefined||r[5]===k)?g(r)*r[i]/100:0),0);
+for(let n=0;n<25;n++)for(const k of['p','c','f']){const own=sum(ix[k],k),rest=sum(ix[k])-own;s[k]=Math.min(5,Math.max(k==='f'?0:.15,s[k]*(m[k]-rest)/(own||1)))||0;if(k==='f'&&!s.f)s.f=.001}
+const out=ML.map(([a,b,f])=>({a,b,f:f.map(r=>{const q=r5(g(r));return{n:r[0],q,v:[1,2,3].map(i=>q*r[i]/100)}}).filter(x=>x.q)}));const t=[0,1,2].map(i=>out.reduce((a,x)=>a+x.f.reduce((c,y)=>c+y.v[i],0),0));return{out,t,k:t[0]*4+t[1]*4+t[2]*9}}
+
+// training: key lift first, home swap second
+const E={bp:['Flat dumbbell press','Dumbbell floor press'],ip:['Incline dumbbell press','Feet-raised press-up'],cp:['Machine chest press','Tempo press-up'],sp:['Machine shoulder press','Dumbbell shoulder press'],lr:['Cable lateral raise','Dumbbell lateral raise'],pd:['Rope pushdown','Overhead dumbbell extension'],dp:['Assisted dip','Close-grip press-up'],lp:['Lat pulldown','One-arm dumbbell row'],rw:['Chest-supported row','Bent-over dumbbell row'],cr:['Seated cable row','Dumbbell pullover'],rd:['Reverse pec deck','Bent-over rear delt raise'],cu:['Incline dumbbell curl','Dumbbell curl'],hc:['Hammer curl','Hammer curl'],lg:['Leg press','Goblet squat'],hs:['Hack squat','Heel-raised goblet squat'],rl:['Romanian deadlift','Dumbbell Romanian deadlift'],le:['Leg extension','Split squat'],lc:['Lying leg curl','Sliding leg curl'],ca:['Standing calf raise','Single-leg calf raise'],ht:['Hip thrust','Dumbbell hip thrust'],bs:['Bulgarian split squat','Bulgarian split squat'],ab:['Hip abduction machine','Banded side walk'],kb:['Cable glute kickback','Single-leg glute bridge'],su:['Dumbbell step-up','Dumbbell step-up']};
+const PUSH=['Push','ip','sp','cp','lr','pd'],PULL=['Pull','lp','rw','cr','rd','cu'],LEGS=['Legs','lg','rl','le','lc','ca'];
+const PL={m3:['3 days','Push, pull, legs. The one most dads should run.',PUSH,PULL,LEGS],m4:['4 days','Upper and lower, twice. More volume, shorter sessions.',['Upper A','bp','lp','sp','rw','cu'],['Lower A','lg','rl','le','ca'],['Upper B','ip','cr','lr','rd','dp'],['Lower B','hs','lc','bs','ca']],m5:['5 days','Only if you hit four every week without fail.',PUSH,PULL,LEGS,['Chest and back','bp','cr','cp','lp','rd'],['Shoulders and arms','sp','lr','cu','dp','hc','pd']],
+f3:['3 days','Glutes, upper, legs. A good balance of everything.',['Glutes','ht','rl','kb','ab','lc'],['Upper','lp','sp','cr','ip','lr'],['Legs','lg','bs','le','lc','ca']],fb:['3 days full body','Everything, three times a week. Best if you miss sessions.',['Day one','lg','ip','cr','ht','lr'],['Day two','rl','sp','lp','su','cu'],['Day three','ht','hs','rw','cp','ab']],f4:['4 days','Two lower, two upper, with extra glute work.',['Lower A','ht','lg','lc','ab'],['Upper A','lp','sp','cr','lr'],['Lower B','rl','bs','le','kb'],['Upper B','rw','ip','rd','cu','pd']]};
+const keys=()=>Object.keys(PL).filter(k=>(k[0]==='f')===W()),dl=w=>w===6||w===12;
+const sets=(i,w)=>dl(w)?'2 x '+(i<2?'8':'10'):i===0?(w<4?'3 x 8 to 10':w<6?'4 x 6 to 8':w<9?'3 x 6 to 8':'4 x 5 to 7'):i===1?(w<6?'3 x 8 to 10':'3 x 6 to 8'):(w<4?'2 x 10 to 12':w<9?'3 x 10 to 12':'3 x 12 to 15');
+const ex=c=>E[c][S.wh==='gym'?0:1];
+function plan(){const P=R.P;S.p=Math.min(S.p,P.length-1);const p=P[S.p],D=days(p);$('hi').textContent=S.name?`${S.name}, here's your plan`:"Here's your plan";
+$('pt').innerHTML=tab(P.map(x=>x.t),S.p,'p');$('pi').textContent=TXT[p.k][0];
+$('pd').innerHTML=`<dl>${facts(p).map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl><div>${D.map(([t,m,n])=>`<div class="mc"><h3>${t}</h3><div class="n"><div><b>${n0(m.cal)}</b>calories</div><div><b>${m.p}g</b>protein</div><div><b>${m.c}g</b>carbs</div><div><b>${m.f}g</b>fat</div></div><p class="mut">${n}</p></div>`).join('')}<ul>${TXT[p.k][1].map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+const A=P.flatMap(x=>days(x).map(d=>[x.t+', '+d[0].toLowerCase(),d[1]]));S.m=Math.min(S.m,A.length-1);$('mt').innerHTML=tab(A.map(a=>a[0]),S.m,'m');const s=solve(A[S.m][1]),g=A[S.m][1];
+$('ml').innerHTML=s.out.map(x=>`<div><h3>${x.b}</h3><span class="s">${x.a}</span><ul>${x.f.map(f=>`<li><b>${f.q}g</b><span>${f.n}</span></li>`).join('')}</ul></div>`).join('');
+$('mx').textContent=`Target ${n0(g.cal)} kcal. These portions come to ${n0(s.k)} kcal, with ${n0(s.t[0])}g protein, ${n0(s.t[1])}g carbs and ${n0(s.t[2])}g fat. Season it how you like and swap like for like when the family's having something else.`;
+const K=keys();if(!K.includes(S.plan))S.plan=K[0];const q=PL[S.plan];$('ti').textContent='Pick one day fewer than you think you can manage. Three you hit beats five you feel guilty about. Run the same plan through every phase: hold your strength when you cut, push it when you build.';
+$('tt').innerHTML=K.map(k=>`<button type="button" data-k="plan" data-i="${k}" aria-pressed="${k===S.plan}">${PL[k][0]}</button>`).join('');
+$('tw').innerHTML=Array.from({length:12},(_,i)=>`<button type="button" class="${dl(i+1)?'dl':''}" data-k="wk" data-i="${i+1}" aria-pressed="${S.wk===i+1}" aria-label="Week ${i+1}${dl(i+1)?', deload':''}">${i+1}</button>`).join('');
+$('tn').textContent=q[1]+' '+(dl(S.wk)?`Week ${S.wk} is a deload. Fewer sets, about 20% lighter, leave feeling fresh.`:`Week ${S.wk}: hit the top of the rep range on every set and the weight goes up next time.`);
+$('ts').innerHTML=q.slice(2).map(d=>`<div><h3>${d[0]}</h3><ul>${d.slice(1).map((c,i)=>{const n=ex(c);return`<li><b>${n}</b><span>${sets(i,S.wk)}</span><a href="${VIDEOS[n]||'https://www.youtube.com/results?search_query='+encodeURIComponent(n+' form')}" target="_blank" rel="noopener" aria-label="${n} demo">Demo</a></li>`}).join('')}</ul></div>`).join('')}
+$('plan').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,i=b.dataset.i;S[k]=k==='plan'?i:+i;plan();save();document.querySelector(`[data-k="${k}"][data-i="${i}"]`).focus({preventScroll:true})});
+
+// gate
+$('pv').hidden=!PREVIEW;
+$('gf').addEventListener('submit',e=>{if(!R){e.preventDefault();return}S.name=$('fn').value.trim().slice(0,30);if(PREVIEW||!$('ok').checked||$('hp').value)e.preventDefault();else{$('gf').action=MC;if(TAG_ID)$('gf').append(Object.assign(document.createElement('input'),{type:'hidden',name:'tags',value:TAG_ID}))}
+S.open=1;S.p=S.m=0;render();setTimeout(()=>{$('plan').scrollIntoView();$('plan').focus({preventScroll:true})},60)});
+
+// export
+function pdf(){const d=new jspdf.jsPDF({unit:'pt',format:'a4'}),W=595,M=48;let y=0;const T=(t,x,yy,z=10.5,b=0,c=[10,10,10],o)=>{d.setFont('helvetica',b?'bold':'normal');d.setFontSize(z);d.setTextColor(...c);d.text(String(t).replace(/[^\x20-\xff]/g,''),x,yy,o)},G=[87,98,106];
+const need=h=>{if(y+h>790){d.addPage();y=60}},H=t=>{need(60);y+=12;T(t,M,y,17,1);y+=22},para=t=>{d.setFont('helvetica','normal');d.setFontSize(10.5);for(const l of d.splitTextToSize(t,W-2*M)){need(16);T(l,M,y);y+=15}},line=()=>{d.setDrawColor(213,218,221);d.line(M,y,W-M,y)};
+d.setFillColor(10,10,10);d.rect(0,0,W,120,'F');d.setFillColor(190,48,44);d.rect(0,120,W,6,'F');T('The Long Game',M,58,25,1,[255,255,255]);T((S.name?S.name+'. ':'')+'Built '+fd(new Date(),LG)+'. Leon Charles Coaching',M,82,11,0,[220,220,220]);y=154;T($('ver').textContent,M,y,13.5,1);y+=20;para($('say').textContent);
+R.P.forEach((p,i)=>{need(150);H(`${i+1}. ${p.t}: ${p.wk} weeks from ${fd(p.from,LG)}`);para(`${wt(p.w0)} to ${wt(p.end)}. ${f1(p.bf0)}% to ${f1(p.bf1)}% body fat.`);y+=6;for(const[t,m]of days(p)){need(22);T(t,M,y,10.5,1);T(n0(m.cal)+' kcal',180,y);T(m.p+'g protein',280,y);T(m.c+'g carbs',380,y);T(m.f+'g fat',470,y);y+=6;line();y+=14}for(const r of TXT[p.k][1])para('-  '+r)});
+d.addPage();y=60;H('Your meals');const A=R.P.map(p=>[p.t+', '+days(p)[0][0].toLowerCase(),solve(days(p)[0][1])]);para('Weigh everything raw or dry.');y+=8;A.forEach((a,i)=>{const x=250+i*80;d.splitTextToSize(a[0],72).forEach((l,j)=>T(l,x,y+j*11,9,1))});y+=40;
+ML.forEach(m=>{need(30+m[2].length*15);T(m[1],M,y,11,1);y+=16;m[2].forEach(f=>{T(f[0],M,y);A.forEach((a,i)=>{const q=a[1].out.find(z=>z.b===m[1]).f.find(z=>z.n===f[0]);T(q?q.q+'g':'-',250+i*80,y)});y+=15});y+=8});
+d.addPage();y=60;H('12-week training plan: '+PL[S.plan][0]);para('Weeks 6 and 12 are deloads: two sets, about 20% lighter. Top of the rep range on every set means the weight goes up next time.');y+=10;
+for(const q of PL[S.plan].slice(2)){need(44+q.length*17);T(q[0],M,y,12,1);[['Wk 1-3',1],['4-5',4],['7-8',7],['9-11',9]].forEach(([t],i)=>T(t,235+i*82,y,9,1,G));y+=17;q.slice(1).forEach((c,i)=>{T(ex(c),M,y,10);[1,4,7,9].forEach((w,j)=>T(sets(i,w),235+j*82,y,9.5));y+=6;line();y+=12});y+=12}
+need(60);y+=8;para('General information for over 18s, not medical advice. Speak to your GP first if you have a health condition or take medication.');need(110);y+=14;d.setFillColor(10,10,10);d.rect(M,y,W-2*M,84,'F');T('Want me to run this with you?',M+18,y+28,14,1,[255,255,255]);T('1-2-1 coaching: training, food and weekly check-ins built round your week.',M+18,y+48,10.5,0,[225,225,225]);T('Message me COACH on Instagram: @leoncharlesofficial',M+18,y+66,10.5,1,[255,255,255]);d.link(M,y,W-2*M,84,{url:'https://ig.me/m/leoncharlesofficial'});return d}
+let dls=null;if(PREVIEW){$('pdf').hidden=!0;self.claude?.use?.('downloads').then(x=>{dls=x;$('pdf').hidden=!x}).catch(()=>{})}
+$('pdf').onclick=async()=>{try{const d=pdf();if(dls)await dls.save({filename:'the-long-game-plan.pdf',data:d.output('blob')});else d.save('the-long-game-plan.pdf');$('st').textContent='PDF ready.'}catch{$('st').textContent="The PDF didn't save. Use Copy plan instead."}};
+$('cp').onclick=async()=>{const t=[$('ver').textContent,$('say').textContent,...R.P.map(p=>`${p.t}, ${p.wk} weeks from ${fd(p.from,LG)}\n`+days(p).map(([a,m])=>`${a}: ${n0(m.cal)} kcal, ${m.p}g protein, ${m.c}g carbs, ${m.f}g fat`).join('\n')),...PL[S.plan].slice(2).map(q=>q[0]+'\n'+q.slice(1).map((c,i)=>`${ex(c)}, ${sets(i,S.wk)}`).join('\n'))].join('\n\n');try{await navigator.clipboard.writeText(t);$('st').textContent='Copied. Paste it in your notes.'}catch{$('st').textContent="It didn't copy. Use the PDF instead."}};
+
+// 1-2-1 message, filled in from their numbers
+const msg=()=>{if(!R)return"COACH. I've used The Long Game and I want help with it.";const a=R.P[0];return a.k==='cut'?`COACH. I'm ${wt(S.kg)} and I want to be ${wt(a.end)} by ${fd(dplus(a.raw*7),{day:'numeric',month:'long'})}. Can you help me get there?`:`COACH. I'm ${wt(S.kg)} at about ${f1(S.bf)}% body fat and I want to build. Can you help me do it properly?`};
+function offer(){$('dt').textContent=msg();$('ch2').textContent=R&&R.P[0].wk>=8?`${R.P[0].wk} weeks is a long time to do on your own`:"The plan's the easy bit"}
+$('cl').addEventListener('click',()=>{navigator.clipboard?.writeText(msg()).then(()=>{$('ds').textContent='Copied. Paste it into the chat and hit send.'}).catch(()=>{$('ds').textContent="It didn't copy, so just message me COACH."})});
+$('rs').innerHTML=[1,2,3,4,5,6,7,8,9].map(i=>`<img src="c${i}.jpg" width="360" height="450" loading="lazy" alt="Client before and after coaching">`).join('');
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}}
+function start(d){try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}Object.assign(S,d||{});inputs();render()}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
